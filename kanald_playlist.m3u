@@ -1,6 +1,6 @@
 #EXTM3U
-#PLAYLIST: Kanal D - 06.12.2026 05:15
-# 12 dizi, 110 bölüm
+#PLAYLIST: Kanal D - 07.12.2026 05:39
+# 13 dizi, 112 bölüm
 
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/600155b9e226012d100358b6.jpg" group-title="Kanal D",Acemi Cadı - Daha Sonra İzle01:10:04Acemi Cadı 34. Bölüm
 https://www.kanald.com.tr/acemi-cadi/bolum/acemi-cadi-34-bolum
@@ -202,6 +202,12 @@ https://www.kanald.com.tr/hayat-yolunda/bolum/8-bolum
 
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6834dc8884687ed42a4b7f4e.jpg" group-title="Kanal D",Kavak Yelleri - Daha Sonra İzle00:15:36141.Bölüm
 https://www.kanald.com.tr/embed/54749c02f493b92ff01a54b3
+
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/5475cc73f630990a7c7bf81a.jpg" group-title="Kanal D",Küçük Ağa - Daha Sonra İzle01:50:57Küçük Ağa 36. Bölüm
+https://kanaldvod.duhnet.tv/S8/HLS_VOD/60495_4ffe/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/5475cc73f630990a7c7bf81a.jpg" group-title="Kanal D",Küçük Ağa - Daha Sonra İzle01:42:36Küçük Ağa 35. Bölüm
+https://kanaldvod.duhnet.tv/S8/HLS_VOD/59977_afc0/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6834eea584687ed42a4b7fcd.jpg" group-title="Kanal D",Menekşe İle Halil - Daha Sonra İzle00:14:267.bölüm
 https://www.kanald.com.tr/menekseılehalil/bolum/7-bolum
