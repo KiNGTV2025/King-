@@ -1,6 +1,6 @@
 #EXTM3U
-#PLAYLIST: Kanal D - 07.12.2026 05:39
-# 13 dizi, 112 bölüm
+#PLAYLIST: Kanal D - 08.12.2026 09:19
+# 8 dizi, 104 bölüm
 
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/600155b9e226012d100358b6.jpg" group-title="Kanal D",Acemi Cadı - Daha Sonra İzle01:10:04Acemi Cadı 34. Bölüm
 https://www.kanald.com.tr/acemi-cadi/bolum/acemi-cadi-34-bolum
@@ -194,20 +194,8 @@ https://kanaldvod.duhnet.tv/S8/HLS_VOD/60336_e398/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6834d5b484687ed42a4b7f10.jpg" group-title="Kanal D",Galip Derviş - Daha Sonra İzle00:59:5251. Bölüm
 https://kanaldvod.duhnet.tv/S8/HLS_VOD/59225_bb91/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6834d92684687ed42a4b7f24.jpg" group-title="Kanal D",Hanımın Çiftliği - Daha Sonra İzle00:14:0845. Bölüm
-https://www.kanald.com.tr/diziler/arsiv/haniminciftligi/bolum/45-bolum
-
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/546ca013f6309914d4a68957.jpg" group-title="Kanal D",Hayat Yolunda - Daha Sonra İzle01:50:558.Bölüm
-https://www.kanald.com.tr/hayat-yolunda/bolum/8-bolum
-
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6834dc8884687ed42a4b7f4e.jpg" group-title="Kanal D",Kavak Yelleri - Daha Sonra İzle00:15:36141.Bölüm
 https://www.kanald.com.tr/embed/54749c02f493b92ff01a54b3
-
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/5475cc73f630990a7c7bf81a.jpg" group-title="Kanal D",Küçük Ağa - Daha Sonra İzle01:50:57Küçük Ağa 36. Bölüm
-https://kanaldvod.duhnet.tv/S8/HLS_VOD/60495_4ffe/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/5475cc73f630990a7c7bf81a.jpg" group-title="Kanal D",Küçük Ağa - Daha Sonra İzle01:42:36Küçük Ağa 35. Bölüm
-https://kanaldvod.duhnet.tv/S8/HLS_VOD/59977_afc0/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6834eea584687ed42a4b7fcd.jpg" group-title="Kanal D",Menekşe İle Halil - Daha Sonra İzle00:14:267.bölüm
 https://www.kanald.com.tr/menekseılehalil/bolum/7-bolum
@@ -301,18 +289,6 @@ https://www.kanald.com.tr/embed/5465f059cf45af1064b72861
 
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6834ec2084687ed42a4b7fb7.jpg" group-title="Kanal D",Sihirli Annem - Daha Sonra İzle00:09:46Sihirli Annem 29. Bölüm
 https://www.kanald.com.tr/embed/5465f059cf45af1064b72864
-
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/54f49cc6e50aa93944109d86.jpg" group-title="Kanal D",Ulan İstanbul - Daha Sonra İzle01:55:23Ulan İstanbul 24. Bölüm
-https://kanaldvod.duhnet.tv/S8/HLS_VOD/60416_50ea/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/54f49cc6e50aa93944109d86.jpg" group-title="Kanal D",Ulan İstanbul - Daha Sonra İzle01:49:43Ulan İstanbul 23. Bölüm
-https://kanaldvod.duhnet.tv/S8/HLS_VOD/59885_37ae/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/546ca126f6309914d4a68967.jpg" group-title="Kanal D",Yalan Dünya - Daha Sonra İzle01:18:5690. Bölüm
-https://kanaldvod.duhnet.tv/S8/HLS_VOD/59506_ec36/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/546ca126f6309914d4a68967.jpg" group-title="Kanal D",Yalan Dünya - Daha Sonra İzle01:51:4085.Bölüm
-https://kanaldvod.duhnet.tv/S7/HLS_VOD/45692_17d6/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6834e73184687ed42a4b7f88.jpg" group-title="Kanal D",Zoraki Koca - Daha Sonra İzle00:14:5626.bölüm - FİNAL!
 https://www.kanald.com.tr/diziler/arsiv/zorakikoca/bolum/26-bolum
