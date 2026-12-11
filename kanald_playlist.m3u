@@ -1,6 +1,6 @@
 #EXTM3U
-#PLAYLIST: Kanal D - 10.12.2026 12:29
-# 12 dizi, 111 bölüm
+#PLAYLIST: Kanal D - 11.12.2026 13:13
+# 13 dizi, 112 bölüm
 
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/600155b9e226012d100358b6.jpg" group-title="Kanal D",Acemi Cadı - Daha Sonra İzle01:10:04Acemi Cadı 34. Bölüm
 https://www.kanald.com.tr/acemi-cadi/bolum/acemi-cadi-34-bolum
@@ -196,6 +196,9 @@ https://kanaldvod.duhnet.tv/S8/HLS_VOD/59225_bb91/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6834d92684687ed42a4b7f24.jpg" group-title="Kanal D",Hanımın Çiftliği - Daha Sonra İzle00:14:0845. Bölüm
 https://www.kanald.com.tr/diziler/arsiv/haniminciftligi/bolum/45-bolum
+
+#EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/546ca013f6309914d4a68957.jpg" group-title="Kanal D",Hayat Yolunda - Daha Sonra İzle01:50:558.Bölüm
+https://www.kanald.com.tr/hayat-yolunda/bolum/8-bolum
 
 #EXTINF:-1 tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6834dc8884687ed42a4b7f4e.jpg" group-title="Kanal D",Kavak Yelleri - Daha Sonra İzle00:15:36141.Bölüm
 https://www.kanald.com.tr/embed/54749c02f493b92ff01a54b3
